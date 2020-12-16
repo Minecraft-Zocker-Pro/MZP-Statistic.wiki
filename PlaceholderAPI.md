@@ -1,6 +1,8 @@
 <h3>PlaceholderAPI</h3>
 <p>For using these placeholders, you need to install the plugin <a href="https://www.spigotmc.org/resources/placeholderapi.6245/">PlaceholderAPI.</p>
-  <table>
+ 
+<h3>Statistic</h3>
+ <table>
     <tr>
       <th>Placeholder</th>
       <th>Note</th>
@@ -33,6 +35,10 @@
       <td>%mzpstatistic_streak_total%</td>
       <td>Streaks Total</td>
   </tr>
+    <tr>
+      <td>%mzpstatistic_kd%</td>
+      <td>K/D</td>
+  </tr> 
   <tr>
       <td>%mzpstatistic_hostile_kill%</td>
       <td>Hostile Kill</td>
@@ -144,5 +150,17 @@
   <tr>
       <td>%mzpstatistic_void_fall_total%</td>
       <td>Void Fall Total</td>
+  </tr>
+</table>
+
+<h3>Leaderboard</h3>
+ <table>
+    <tr>
+      <th>Placeholder</th>
+      <th>Note</th>
+    </tr>  
+    <tr>
+      <td>%mzpstatistic_placement_TYPE%</td>
+      <td>Display the placement of the type</td>
   </tr>
 </table>
