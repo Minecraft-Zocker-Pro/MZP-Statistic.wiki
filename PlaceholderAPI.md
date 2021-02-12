@@ -151,6 +151,14 @@
       <td>%mzpstatistic_void_fall_total%</td>
       <td>Void Fall Total</td>
   </tr>
+  <tr>
+      <td>%mzpstatistic_breed%</td>
+      <td>Breed</td>
+  </tr>
+  <tr>
+      <td>%mzpstatistic_breed_total%</td>
+      <td>Breed Total</td>
+  </tr>
 </table>
 
 <h3>Leaderboard</h3>
