@@ -153,7 +153,7 @@
   </tr>
   <tr>
       <td>%mzpstatistic_breed%</td>
-      <td>Breed <b>Available in mc ver. 1.10+</b></td>
+      <td>Breed - <b>Available in mc ver. 1.10+</b></td>
   </tr>
   <tr>
       <td>%mzpstatistic_breed_total%</td>
