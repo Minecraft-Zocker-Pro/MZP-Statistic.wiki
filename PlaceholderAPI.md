@@ -153,11 +153,11 @@
   </tr>
   <tr>
       <td>%mzpstatistic_breed%</td>
-      <td>Breed</td>
+      <td>Breed <b>Available in 1.10+</b></td>
   </tr>
   <tr>
       <td>%mzpstatistic_breed_total%</td>
-      <td>Breed Total</td>
+      <td>Breed Total - <b>Available in 1.10+</b></td>
   </tr>
 </table>
 
